@@ -1,5 +1,5 @@
-#!/usr/bon/python3
-"""deletes all state with name containing a from the database"""
+#!/usr/bin/python3
+"""Deletes states containing the letter a"""
 
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
@@ -25,4 +25,5 @@ if __name__ == "__main__":
         session.delete(state)
 
     session.commit()
+
     session.close()
