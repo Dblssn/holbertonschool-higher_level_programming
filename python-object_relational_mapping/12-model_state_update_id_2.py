@@ -14,12 +14,13 @@ if __name__ == "__main__":
         )
     )
 
-Session = sessionmaker(bind=engine)
-session = Session()
+    Session = sessionmaker(bind=engine)
+    session = Session()
 
-state = session.query(State).filter(State.id == 2).first()
-state.name = "New Mexico"
+    state = session.query(State).filter(State.id == 2).first()
 
-session.commit()
+    state.name = "New Mexico"
 
-session.close()
+    session.commit()
+
+    session.close()
